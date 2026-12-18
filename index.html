@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeless Beauty Secrets: German store structure</title>
+<meta name="claude:search" content="A page-structure proposal for a German soap web shop, shown as greyscale wireframes with notes beside every section. It compares two ways to lay out the homepage, a fragrance-first store and an editorial story-led store, then combines them into one recommended structure. Reads like an annotated wireframe or site map from a design agency.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&family=Figtree:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#1c1917);--soft:light-dark(#f7f5f3,#231f1c);--card:light-dark(#eeeae6,#2d2824);
+--ink:light-dark(#1a1714,#f4f0ec);--head:light-dark(#70645c,#d8cdc4);--body:light-dark(#3b3631,#d9d2cb);--muted:light-dark(#7a7068,#a99f97);
+--line:light-dark(#e6e1dc,#3a342f);--acc:#009292;--acc2:light-dark(#007674,#3cc2bf);
+--paper:light-dark(#ffffff,#221e1b);--ph:light-dark(#efebe8,#2f2a26);--ph2:light-dark(#ddd6d0,#3b3530);--wk:light-dark(#70645c,#cfc3b9);
+--serif:"Cormorant Garamond",Garamond,"Times New Roman",serif;--sans:Inter,-apple-system,"Segoe UI",Roboto,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.55 var(--sans);overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--head);letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(38px,4.4vw,64px);line-height:1.04}
+h2{font-size:clamp(32px,3vw,48px);line-height:1.08}
+h3{font-size:clamp(24px,2vw,30px);line-height:1.15}
+h4{margin:0 0 6px;font-size:17px;font-weight:600;color:var(--ink)}
+p{margin:0 0 12px}
+a{color:var(--acc2)}
+.wrap{max-width:1760px;margin:0 auto;padding:0 clamp(16px,3vw,64px)}
+/* top bar */
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.brand{flex:none;font-family:var(--serif);font-size:22px;color:var(--ink);white-space:nowrap}
+.brand small{font-family:var(--sans);font-size:13px;color:var(--muted);margin-left:10px}
+.scroll{overflow-x:auto;display:flex;gap:4px;scrollbar-width:none}
+.scroll a{flex:none;padding:8px 14px;border-radius:8px;color:var(--muted);font-size:14px;font-weight:500;text-decoration:none}
+.scroll a:hover,.scroll a:focus-visible{background:var(--card);color:var(--ink)}
+@media(max-width:900px){.top{position:static}}
+/* hero */
+.hero{padding:72px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:center}
+.lead{font-size:19px;color:var(--body);max-width:56ch;margin-top:20px}
+.keys{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.key{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:999px;padding:8px 16px 8px 8px;font-size:14px;color:var(--ink)}
+.key b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--wk);color:var(--bg);font-size:13px}
+.key b.n{background:var(--acc);color:#fff}
+.maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;background:var(--soft);border-radius:16px;padding:28px}
+.map h4{font-size:15px;margin-bottom:12px}
+.map div{border-radius:6px;margin-bottom:6px;padding:3px 10px;line-height:1.3;font-size:12.5px;display:flex;align-items:center;color:var(--ink);background:var(--paper);border:1px solid var(--line)}
+.map div.n{background:var(--acc);color:#fff;border-color:var(--acc)}
+.map div.k{background:var(--wk);color:var(--bg);border-color:var(--wk)}
+.legend{grid-column:1/-1;font-size:13px;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1px solid var(--line);background:var(--paper)}
+.legend i.n{background:var(--acc);border-color:var(--acc)}.legend i.k{background:var(--wk);border-color:var(--wk)}
+/* direction typefaces */
+.fa .w,.fa .w .bt,.fa .w .ch,.fa .w .field,.fa .w .opt,.fa .w .tabs,.fa .w .lab{font-family:Poppins,sans-serif}
+.fa .w{font-weight:300}
+.fa .w .big{font-family:Poppins,sans-serif;font-weight:700;text-transform:uppercase;font-size:19px;letter-spacing:0;line-height:1.2}
+.fa .head h2{font-family:Poppins,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:0;font-size:clamp(28px,2.4vw,40px)}
+.fb .w,.fb .w .bt,.fb .w .ch,.fb .w .field,.fb .w .opt,.fb .w .tabs,.fb .w .lab,.fb .w .cmp{font-family:Figtree,sans-serif}
+.fb .w .big{font-family:"Instrument Serif",serif;font-weight:400;font-size:27px;letter-spacing:0;line-height:1.1}
+.fb .head h2{font-family:"Instrument Serif",serif;font-weight:400;letter-spacing:0}
+.type{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.type span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--ink);background:var(--paper)}
+/* sections */
+.sec{padding:96px 0;border-top:1px solid var(--line)}
+.sec.alt{background:var(--soft)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:48px;align-items:end;margin-bottom:48px}
+.head p{font-size:17px;margin:0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--card);color:var(--ink);margin-bottom:14px}
+.tag.n{background:var(--acc);color:#fff}
+/* annotated rows */
+.rows{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);column-gap:48px}
+.w{background:var(--paper);border-inline:1px solid var(--line);padding:28px 36px;border-bottom:1px dashed var(--line);position:relative}
+.w.first{border-top:1px solid var(--line);border-radius:12px 12px 0 0;padding-top:0}
+.w.last{border-bottom:1px solid var(--line);border-radius:0 0 12px 12px}
+.w.flush{padding-inline:0}
+.url{display:flex;align-items:center;gap:8px;height:40px;margin:0 -36px 0;padding:0 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.w.flush .url{margin:0}
+.url span{background:var(--soft);border-radius:6px;padding:3px 12px}
+.pin{position:absolute;left:-14px;top:24px;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center;z-index:2}
+.w.first .pin{top:64px}
+.nt{padding:24px 0 24px;border-bottom:1px dashed var(--line);font-size:15px}
+.nt.first{padding-top:64px}
+.nt .h{display:flex;gap:12px;align-items:baseline}
+.nt .h b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--acc);color:#fff;font-size:12px;display:grid;place-items:center}
+.nt p{margin:0 0 8px;color:var(--body)}
+.fit{background:var(--card);border-radius:8px;padding:10px 14px;font-size:14px;color:var(--ink)}
+.fit strong{font-weight:600}
+/* wire primitives */
+.box{background:var(--ph);border-radius:8px;display:grid;place-items:center;color:var(--muted);font-size:13px;text-align:center;padding:10px;gap:4px;align-content:center}
+.box i{font-size:22px}
+.box.dk{background:var(--ph2)}
+.ln{height:9px;border-radius:5px;background:var(--ph2);margin:6px 0}
+.ln.t{height:16px;background:var(--wk);opacity:.85;margin:8px 0}
+.ln.s{height:7px;background:var(--ph)}
+.lab{font-size:12px;color:var(--muted);margin:2px 0}
+.big{font-family:var(--serif);font-size:24px;color:var(--ink);line-height:1.1;margin:6px 0}
+.bt{display:inline-flex;align-items:center;gap:6px;background:var(--wk);color:var(--bg);font-size:12px;font-weight:500;border-radius:6px;padding:7px 14px;margin-top:8px;white-space:nowrap}
+.bt.o{background:none;color:var(--ink);border:1px solid var(--wk)}
+.bt.acc{background:var(--acc);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.ch{border:1px solid var(--ph2);border-radius:999px;padding:3px 12px;font-size:12px;color:var(--body)}
+.ch.on{background:var(--wk);color:var(--bg);border-color:var(--wk)}
+.g{display:grid;gap:14px}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.c4{grid-template-columns:repeat(4,minmax(0,1fr))}.c5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12px;color:var(--body)}
+.hd .lg{font-family:var(--serif);font-size:19px;color:var(--ink)}
+.hd .nv{display:flex;gap:16px;flex-wrap:wrap}
+.hd .ic{display:flex;gap:12px;font-size:17px;color:var(--ink)}
+.bar{background:var(--wk);color:var(--bg);font-size:11.5px;text-align:center;padding:5px;border-radius:4px;margin-bottom:12px}
+.strip{display:flex;justify-content:space-around;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--ink)}
+.strip span{display:flex;align-items:center;gap:6px}.strip i{font-size:17px}
+.pc .box{aspect-ratio:1/1}
+.pc .row{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink);margin-top:6px}
+.plus{width:24px;height:24px;border-radius:50%;background:var(--wk);color:var(--bg);display:grid;place-items:center;font-size:14px}
+.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:center}
+.field{border:1px solid var(--ph2);border-radius:6px;padding:7px 12px;font-size:12px;color:var(--body);display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.tabs{display:flex;gap:20px;border-bottom:1px solid var(--ph2);font-size:12.5px;color:var(--muted);padding-bottom:6px;margin-bottom:10px}
+.tabs b{color:var(--ink);font-weight:600;border-bottom:2px solid var(--wk);padding-bottom:5px;margin-bottom:-7px}
+.opt{border:1px solid var(--ph2);border-radius:6px;padding:8px 12px;font-size:12px;display:flex;justify-content:space-between;margin-top:8px;color:var(--ink)}
+.opt.on{border-color:var(--wk);box-shadow:inset 0 0 0 1px var(--wk)}
+.ftr{background:var(--ph2);border-radius:8px;padding:18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.step{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--ink)}
+.step b{width:22px;height:22px;border-radius:50%;border:1px solid var(--wk);display:grid;place-items:center;font-size:11px}
+.cmp{font-size:12px;width:100%;border-collapse:collapse;color:var(--ink)}
+.cmp td{border-top:1px solid var(--ph2);padding:7px 6px}
+.cmp td:first-child{color:var(--muted)}
+/* comparison */
+table.vs{width:100%;border-collapse:collapse;font-size:15px;background:var(--paper);border-radius:12px;overflow:hidden}
+table.vs th,table.vs td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+table.vs th{font-weight:600;color:var(--ink);background:var(--card);font-size:14px}
+table.vs td:first-child{font-weight:600;color:var(--ink);width:18%}
+/* proposal list */
+.plan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.ol{list-style:none;margin:0;padding:0;counter-reset:s}
+.ol li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:14px;align-items:start;padding:16px 0;border-bottom:1px solid var(--line)}
+.ol li::before{content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:13px;font-weight:600;color:var(--ink)}
+.ol li b{display:block;color:var(--ink);font-weight:600}
+.ol li span{font-size:14.5px}
+.src{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--card);color:var(--ink);white-space:nowrap}
+.src.n{background:var(--acc);color:#fff}
+.src.k{background:var(--wk);color:var(--bg)}
+.next{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.nx{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:24px}
+.nx i{font-size:26px;color:var(--acc2)}
+.nx h4{margin-top:12px}
+.nx p{font-size:14.5px;margin:0}
+footer{padding:40px 0 56px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:1400px){.brand small{display:none}}
+@media(max-width:1200px){.rows{grid-template-columns:minmax(0,1fr) minmax(0,340px);column-gap:32px}.next{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){
+.hero .wrap,.head,.plan{grid-template-columns:minmax(0,1fr)}
+.rows{grid-template-columns:minmax(0,1fr)}
+.rows>.nt{padding:16px 0 32px;border-bottom:0}.rows>.nt.first{padding-top:16px}
+.w,.w.first,.w.last{border:1px solid var(--line);border-radius:12px;margin-top:8px}
+.w.first{padding-top:0}
+.pin,.w.first .pin{left:auto;right:12px;top:-12px}
+}
+@media(max-width:640px){
+.maps{grid-template-columns:minmax(0,1fr);padding:18px}
+.w{padding:22px 18px}.url{margin:0 -18px}
+.c4,.c5{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(2,minmax(0,1fr))}
+.half{grid-template-columns:minmax(0,1fr)}
+.ftr{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hd .nv{display:none}
+.next{grid-template-columns:minmax(0,1fr)}
+table.vs thead{display:none}table.vs tr{display:block;border-bottom:1px solid var(--line);padding:14px 16px}table.vs td,table.vs td:first-child{display:block;border:0;padding:3px 0;width:auto;font-size:14.5px}table.vs td:first-child{font-size:16px}table.vs td:nth-child(2)::before{content:"A · ";font-weight:600;color:var(--ink)}table.vs td:nth-child(3)::before{content:"B · ";font-weight:600;color:var(--ink)}
+.ol li{grid-template-columns:32px minmax(0,1fr)}.ol li .src{grid-column:2;justify-self:start}
+}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--ink)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">Timeless Beauty Secrets <small>German store · page structure</small></div>
+    <nav class="scroll" aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#a-home">A · Homepage</a>
+      <a href="#b-home">B · Homepage</a>
+      <a href="#compare">A vs B</a>
+      <a href="#proposal">Our proposal</a>
+      <a href="#next">Next steps</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="overview">
+  <div class="wrap">
+    <div>
+      <span class="tag">Draft for discussion · Troopod · in your current site colours</span>
+      <h1>Two ways to structure the German soap store homepage, and the one we recommend</h1>
+      <p class="lead">These are layouts, not designs. Grey boxes stand for photos and text; the notes beside each block say what it does and how it would work for your soaps. Each direction is set in the typefaces that suit its style; colours and photography come later, from your brand guidelines.</p>
+      <div class="keys">
+        <span class="key"><b>A</b>Fragrance-first store</span>
+        <span class="key"><b>B</b>Editorial, story-led store</span>
+        <span class="key"><b class="n">+</b>Built new for Timeless</span>
+      </div>
+    </div>
+    <div class="maps" aria-label="Homepage section maps">
+      <div class="map"><h4>A · Fragrance-first</h4><div style="min-height:20px">Offer bar + menu</div><div style="min-height:58px">Full-width photo hero</div><div style="min-height:20px">Trust strip</div><div style="min-height:40px">Shop by moment tiles</div><div style="min-height:40px">Bestsellers</div><div style="min-height:22px">Newsletter</div><div style="min-height:46px">Explore by scent family</div><div style="min-height:30px">Category grid</div><div style="min-height:22px">Reviews + press</div><div style="min-height:26px">Journal</div><div style="min-height:26px" class="k">Footer</div></div>
+      <div class="map"><h4>B · Story-led</h4><div style="min-height:20px">Offer bar + menu</div><div style="min-height:58px">Split hero: words + still life</div><div style="min-height:40px">Bestsellers with badges</div><div style="min-height:40px">Gift finder (half / half)</div><div style="min-height:40px">New product story</div><div style="min-height:26px">Sets</div><div style="min-height:20px">Proof icons</div><div style="min-height:30px">Category slider</div><div style="min-height:34px">Club / loyalty</div><div style="min-height:30px">Where it is made</div><div style="min-height:26px" class="k">Footer</div></div>
+      <div class="map"><h4>Recommended for Timeless</h4><div style="min-height:20px">Offer bar + menu</div><div style="min-height:58px">Split hero + pack CTA</div><div style="min-height:20px">Trust strip</div><div style="min-height:46px">Explore by scent family</div><div style="min-height:40px" class="n">Build your pack</div><div style="min-height:40px">Bestsellers</div><div style="min-height:40px">How it is made</div><div style="min-height:22px">Proof icons</div><div style="min-height:34px">Gift finder</div><div style="min-height:22px">Reviews</div><div style="min-height:26px" class="k">Footer</div></div>
+      <p class="legend"><span><i></i>Taken from A or B</span><span><i class="n"></i>New, for mixed packs of 4, 8, 12</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIRECTION A HOMEPAGE ============ -->
+<section class="sec fa" id="a-home">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="tag">Direction A</span><h2>Fragrance-first store</h2><div class="type"><span style="font-family:Poppins;font-weight:700">Headings: Poppins Bold, capitals</span><span style="font-family:Poppins;font-weight:300">Text: Poppins Light</span></div></div>
+      <p>A warm, browsable shop where scent is the way in. Lots of ways to start shopping, very short paths to the cart, and trust signals right under the hero. Best for visitors arriving cold from Meta ads.</p>
+    </div>
+    <div class="rows">
+      <div class="w first"><span class="pin">1</span><div class="url"><i class="ph ph-lock-simple"></i><span>timelessbeautysecrets.de</span></div>
+        <div style="padding-top:14px"><div class="bar">Offer line · e.g. launch discount or free sample with every order</div>
+        <div class="hd"><span class="lg">Logo</span><span class="nv"><span>Bestsellers</span><span>All soaps</span><span>Sets</span></span><span class="ic"><i class="ph ph-magnifying-glass"></i><i class="ph ph-heart"></i><i class="ph ph-user"></i><i class="ph ph-handbag"></i></span></div></div></div>
+      <div class="nt first"><div class="h"><b>1</b><h4>Offer bar and slim menu</h4></div><p>One line for the current offer, then a menu with only three links. Search, wishlist, account and a cart that shows its total sit on the right.</p><p class="fit"><strong>For Timeless:</strong> with one soap type at launch, three links are enough. Add the DE / EN and € / CHF switch next to the cart.</p></div>
+
+      <div class="w"><span class="pin">2</span><div class="box" style="height:300px"><i class="ph ph-image"></i>Full-width lifestyle photo<br><span class="big">One short promise</span><span class="bt">Shop now</span></div></div>
+      <div class="nt"><div class="h"><b>2</b><h4>Full-width photo hero</h4></div><p>One emotional photo across the whole screen, one line of copy and one button. No sliders.</p><p class="fit"><strong>For Timeless:</strong> soaps with the fragrance ingredients they are made from (bergamot, rose, sandalwood). Button goes to “Build your pack”.</p></div>
+
+      <div class="w"><span class="pin">3</span><div class="strip"><span><i class="ph ph-star"></i>Rating score</span><span><i class="ph ph-truck"></i>Free delivery</span><span><i class="ph ph-credit-card"></i>Payment options</span><span><i class="ph ph-timer"></i>Delivery time</span></div></div>
+      <div class="nt"><div class="h"><b>3</b><h4>Trust strip</h4></div><p>Directly under the hero: review score, shipping promise and how you can pay. It answers “can I trust this shop?” before the visitor scrolls.</p><p class="fit"><strong>For Timeless:</strong> this matters most for a brand shipping from India. Free delivery, roughly 4 working days, FedEx tracking, and the payment logos once decided.</p></div>
+
+      <div class="w"><span class="pin">4</span><div class="big" style="text-align:center">Rituals for your…</div><div class="g c2" style="margin-top:10px"><div class="box" style="height:96px">Tile · photo + label</div><div class="box" style="height:96px">Tile · photo + label</div><div class="box" style="height:96px">Tile · photo + label</div><div class="box" style="height:96px">Tile · photo + label</div></div></div>
+      <div class="nt"><div class="h"><b>4</b><h4>Shop by moment, 2 × 2 tiles</h4></div><p>Four big photo tiles, each with a short label and a link. Gives browsers an easy first click.</p><p class="fit"><strong>For Timeless:</strong> Everyday ritual · Gift · Try something new · Value pack of 12.</p></div>
+
+      <div class="w"><span class="pin">5</span><div class="lab">BESTSELLERS</div><div class="ln t" style="width:30%"></div><div class="g c4" style="margin-top:10px">
+        <div class="pc"><div class="box"><i class="ph ph-image"></i></div><div class="lab">★★★★★</div><div class="ln s" style="width:80%"></div><div class="row"><span>€ price · €/100 g</span><span class="plus">+</span></div></div>
+        <div class="pc"><div class="box"><i class="ph ph-image"></i></div><div class="lab">★★★★★</div><div class="ln s" style="width:70%"></div><div class="row"><span>€ price · €/100 g</span><span class="plus">+</span></div></div>
+        <div class="pc"><div class="box"><i class="ph ph-image"></i></div><div class="lab">★★★★★</div><div class="ln s" style="width:75%"></div><div class="row"><span>€ price · €/100 g</span><span class="plus">+</span></div></div>
+        <div class="pc"><div class="box"><i class="ph ph-image"></i></div><div class="lab">★★★★★</div><div class="ln s" style="width:60%"></div><div class="row"><span>€ price · €/100 g</span><span class="plus">+</span></div></div></div></div>
+      <div class="nt"><div class="h"><b>5</b><h4>Bestseller carousel with quick add</h4></div><p>Product cards with stars, price, price per 100 g and a round “+” that adds to cart without opening the product.</p><p class="fit"><strong>For Timeless:</strong> German shops normally show a price per weight next to the price, so we leave room for it. Reviews were key on your Amazon.de listings, so stars sit on every card.</p></div>
+
+      <div class="w"><span class="pin">6</span><div class="half"><div class="box" style="height:120px"><i class="ph ph-image"></i>Photo</div><div><div class="ln t" style="width:70%"></div><div class="ln" style="width:90%"></div><div class="field">Email address <span class="bt" style="margin:0">Sign up</span></div></div></div></div>
+      <div class="nt"><div class="h"><b>6</b><h4>Newsletter with a welcome offer</h4></div><p>Half photo, half sign-up form with a small discount for joining.</p><p class="fit"><strong>For Timeless:</strong> optional at launch (you did not pick a sign-up discount). It can carry the launch discount instead.</p></div>
+
+      <div class="w"><span class="pin">7</span><div class="big" style="text-align:center">Find your scent</div><div class="chips" style="justify-content:center;margin:10px 0 12px"><span class="ch on">Floral</span><span class="ch">Citrus</span><span class="ch">Woody</span><span class="ch">Herbal</span><span class="ch">Spicy</span><span class="ch">Fresh</span><span class="ch">Sweet</span></div><div class="g c2"><div class="box" style="height:80px">Fragrance photo · name</div><div class="box" style="height:80px">Fragrance photo · name</div><div class="box" style="height:80px">Fragrance photo · name</div><div class="box" style="height:80px">Fragrance photo · name</div></div><div style="text-align:center"><span class="bt">Start the scent finder</span></div></div>
+      <div class="nt"><div class="h"><b>7</b><h4>Explore by scent family</h4></div><p>Clickable scent families (floral, citrus, woody…) change the four fragrance tiles below. A button opens a short scent finder.</p><p class="fit"><strong>For Timeless:</strong> the strongest idea for you, since choice of fragrance is why people buy. We would keep the finder to filters, not a quiz.</p></div>
+
+      <div class="w"><span class="pin">8</span><div class="lab">CATEGORIES</div><div class="g c3" style="margin-top:8px"><div class="box" style="height:70px">Category</div><div class="box" style="height:70px">Category</div><div class="box" style="height:70px">Category</div><div class="box" style="height:70px">Category</div><div class="box" style="height:70px">Category</div><div class="box" style="height:70px">Category</div></div></div>
+      <div class="nt"><div class="h"><b>8</b><h4>Category grid</h4></div><p>A grid of photo tiles, one per product category.</p><p class="fit"><strong>For Timeless:</strong> not needed at launch with one soap type. The slot is ready for body moisturiser, gift boxes and more soap types later this year.</p></div>
+
+      <div class="w"><span class="pin">9</span><div class="g c5"><div class="box" style="height:40px">Logo</div><div class="box" style="height:40px">Logo</div><div class="box" style="height:40px">Logo</div><div class="box" style="height:40px">Logo</div><div class="box" style="height:40px">Logo</div></div><div class="g c3" style="margin-top:12px"><div class="box" style="height:60px">Review card</div><div class="box" style="height:60px">Review card</div><div class="box" style="height:60px">Review card</div></div></div>
+      <div class="nt"><div class="h"><b>9</b><h4>Press and review proof</h4></div><p>A row of press logos, then customer reviews from an independent review service.</p><p class="fit"><strong>For Timeless:</strong> start with reviews (photo reviews were on your wish list); add press logos once there is German coverage.</p></div>
+
+      <div class="w"><span class="pin">10</span><div class="lab">JOURNAL</div><div class="g c4" style="margin-top:8px"><div><div class="box" style="height:80px"></div><div class="ln s"></div><div class="ln s" style="width:60%"></div></div><div><div class="box" style="height:80px"></div><div class="ln s"></div><div class="ln s" style="width:60%"></div></div><div><div class="box" style="height:80px"></div><div class="ln s"></div><div class="ln s" style="width:60%"></div></div><div><div class="box" style="height:80px"></div><div class="ln s"></div><div class="ln s" style="width:60%"></div></div></div></div>
+      <div class="nt"><div class="h"><b>10</b><h4>Journal / blog teasers</h4></div><p>Four article cards with how-to topics.</p><p class="fit"><strong>For Timeless:</strong> phase 2. Topics like “how a bar is made from scratch” help German search later.</p></div>
+
+      <div class="w last"><span class="pin">11</span><div class="strip" style="margin-bottom:12px"><span><i class="ph ph-truck"></i>Free delivery</span><span><i class="ph ph-shield-check"></i>Secure payment</span><span><i class="ph ph-chat-circle"></i>Write to us</span></div><div class="ftr"><div><div class="ln t" style="width:60%"></div><div class="ln s"></div><div class="ln s"></div></div><div><div class="lab">Help</div><div class="ln s"></div><div class="ln s"></div><div class="ln s"></div></div><div><div class="lab">About</div><div class="ln s"></div><div class="ln s"></div></div><div><div class="lab">Legal</div><div class="ln s"></div><div class="ln s"></div><div class="ln s"></div></div></div></div>
+      <div class="nt"><div class="h"><b>11</b><h4>Trust row and footer</h4></div><p>A last trust row, then a footer with newsletter, help (tracking, returns, contact), about and legal pages.</p><p class="fit"><strong>For Timeless:</strong> Order tracking and the legal pages (Impressum, privacy, terms, withdrawal) live here.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIRECTION B HOMEPAGE ============ -->
+<section class="sec fb" id="b-home">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="tag">Direction B</span><h2>Editorial, story-led store</h2><div class="type"><span style="font-family:Instrument Serif,serif;font-size:16px">Headings: elegant serif</span><span style="font-family:Figtree">Text: Figtree</span></div></div>
+      <p>Calm, premium and spacious. Big half-and-half blocks of photo and story, fewer things per screen, and a strong sense of who makes the products and why. Closer to the Lush / Aesop feeling you described.</p>
+    </div>
+    <div class="rows">
+      <div class="w first"><span class="pin">1</span><div class="url"><i class="ph ph-lock-simple"></i><span>timelessbeautysecrets.de</span></div>
+        <div style="padding-top:14px"><div class="bar">Offer line</div><div class="hd"><span class="lg" style="letter-spacing:.3em;font-size:15px">LOGO</span><span class="nv"><span>Soaps</span><span>Gifts</span><span>Club</span><span>Our craft</span><span>About us</span></span><span class="ic"><span style="font-size:12px">DE</span><i class="ph ph-magnifying-glass"></i><i class="ph ph-user"></i><i class="ph ph-heart"></i><i class="ph ph-handbag"></i></span></div></div></div>
+      <div class="nt first"><div class="h"><b>1</b><h4>Wider menu with story links</h4></div><p>Five menu items, two of them about the brand (club, knowledge, about). Language switch on the right.</p><p class="fit"><strong>For Timeless:</strong> Soaps · Gifts · Our craft · About us. “Club” only if loyalty points come later.</p></div>
+
+      <div class="w"><span class="pin">2</span><div class="half"><div><span class="big" style="font-size:30px">A two-line promise in a calm serif</span><div class="ln" style="width:70%"></div><span class="bt">Shop now</span></div><div class="box" style="height:240px"><i class="ph ph-image"></i>Product still life on a plain background</div></div></div>
+      <div class="nt"><div class="h"><b>2</b><h4>Split hero: words left, still life right</h4></div><p>Text and button on a plain background, product photo on the right. Feels like a magazine cover rather than a banner.</p><p class="fit"><strong>For Timeless:</strong> a row of bars in many colours, each a different fragrance, shows choice at a glance.</p></div>
+
+      <div class="w"><span class="pin">3</span><div class="hd" style="margin-bottom:10px"><span class="big" style="margin:0">Our bestsellers</span><span>All products</span></div><div class="g c5">
+        <div class="pc"><div class="box"><span class="ch" style="background:var(--paper)">New</span></div><div class="ln s" style="width:80%"></div><div class="ln s" style="width:60%"></div><div class="lab">€ · €/100 g</div><span class="bt o">+ Add</span></div>
+        <div class="pc"><div class="box"><span class="ch" style="background:var(--paper)">Bestseller</span></div><div class="ln s" style="width:80%"></div><div class="ln s" style="width:60%"></div><div class="lab">€ · €/100 g</div><span class="bt o">+ Add</span></div>
+        <div class="pc"><div class="box"></div><div class="ln s" style="width:80%"></div><div class="ln s" style="width:60%"></div><div class="lab">€ · €/100 g</div><span class="bt o">+ Add</span></div>
+        <div class="pc"><div class="box"></div><div class="ln s" style="width:80%"></div><div class="ln s" style="width:60%"></div><div class="lab">€ · €/100 g</div><span class="bt o">+ Add</span></div>
+        <div class="pc"><div class="box"></div><div class="ln s" style="width:80%"></div><div class="ln s" style="width:60%"></div><div class="lab">€ · €/100 g</div><span class="bt o">+ Add</span></div></div></div>
+      <div class="nt"><div class="h"><b>3</b><h4>Bestsellers with small badges</h4></div><p>Five cards on a calm background, each with a small “New” or “Bestseller” badge, one-line benefit and a quiet outline button.</p><p class="fit"><strong>For Timeless:</strong> badge ideas: Bestseller · New scent · Gift favourite.</p></div>
+
+      <div class="w flush"><span class="pin">4</span><div class="half" style="gap:0"><div class="box dk" style="height:220px;border-radius:0"><i class="ph ph-image"></i>Fragrance photo</div><div style="padding:0 32px"><span class="big">Find the perfect fragrance</span><div class="ln" style="width:90%"></div><div class="ln" style="width:70%"></div><span class="bt">Find your scent</span></div></div></div>
+      <div class="nt"><div class="h"><b>4</b><h4>Gift finder, half photo half text</h4></div><p>Two quick questions (who is it for, what do they like) lead to a small set of gift picks.</p><p class="fit"><strong>For Timeless:</strong> two taps, not a quiz: “For whom?” and “Which scent family?”. Leads to a pack or gift box.</p></div>
+
+      <div class="w flush"><span class="pin">5</span><div class="half" style="gap:0"><div style="padding:0 32px"><span class="big">A new product, told as a story</span><div class="ln" style="width:90%"></div><div class="ln" style="width:80%"></div><span class="bt">Discover</span></div><div class="box dk" style="height:220px;border-radius:0"><i class="ph ph-image"></i>Close-up photo</div></div></div>
+      <div class="nt"><div class="h"><b>5</b><h4>Alternating story blocks</h4></div><p>The same half-and-half block, flipped. Used for a launch, a season or a hero ingredient.</p><p class="fit"><strong>For Timeless:</strong> “Our own coconut-oil base” or a new fragrance drop.</p></div>
+
+      <div class="w"><span class="pin">6</span><div class="big">Discover our sets</div><div class="g c4" style="margin-top:8px"><div class="box" style="height:90px">Set card</div><div class="box" style="height:90px">Set card</div><div class="box" style="height:90px">Set card</div><div class="box" style="height:90px">Set card</div></div></div>
+      <div class="nt"><div class="h"><b>6</b><h4>Sets row</h4></div><p>A second product row only for bundles and sets.</p><p class="fit"><strong>For Timeless:</strong> curated packs, e.g. “Citrus four”, “Floral eight”, “The full twelve”.</p></div>
+
+      <div class="w"><span class="pin">7</span><div class="strip"><span><i class="ph ph-flask"></i>Made in our own facility</span><span><i class="ph ph-drop"></i>Ingredient proof</span><span><i class="ph ph-hand-heart"></i>Hand-made</span></div></div>
+      <div class="nt"><div class="h"><b>7</b><h4>Three proof icons</h4></div><p>Three big claims with icons, in one line.</p><p class="fit"><strong>For Timeless:</strong> made from scratch in our own facility · 80% own coconut-oil base · 99.99% pure glycerin. Wording to be checked for EU cosmetics rules.</p></div>
+
+      <div class="w"><span class="pin">8</span><div class="g c5"><div class="box" style="height:120px">Photo · label →</div><div class="box" style="height:120px">Photo · label →</div><div class="box" style="height:120px">Photo · label →</div><div class="box" style="height:120px">Photo · label →</div><div class="box" style="height:120px">Photo · label →</div></div></div>
+      <div class="nt"><div class="h"><b>8</b><h4>Category slider</h4></div><p>A sideways row of tall photo cards with an arrow, one per category.</p><p class="fit"><strong>For Timeless:</strong> at launch, use it for scent families instead of categories.</p></div>
+
+      <div class="w flush"><span class="pin">9</span><div class="half" style="gap:0"><div class="box dk" style="height:180px;border-radius:0"><i class="ph ph-image"></i>Photo</div><div style="padding:0 32px"><span class="big">Join the club</span><div class="ln" style="width:85%"></div><span class="bt">Register</span></div></div></div>
+      <div class="nt"><div class="h"><b>9</b><h4>Loyalty club</h4></div><p>Sign up for points and a welcome reward.</p><p class="fit"><strong>For Timeless:</strong> you did not pick loyalty points; subscribe-and-save and refer-a-friend could fill this block instead.</p></div>
+
+      <div class="w flush"><span class="pin">10</span><div class="half" style="gap:0"><div style="padding:0 32px"><span class="big">Where it is made</span><div class="ln" style="width:90%"></div><div class="ln" style="width:70%"></div><span class="bt o">See how</span></div><div class="box dk" style="height:200px;border-radius:0"><i class="ph ph-video-camera"></i>Video or photo of the place</div></div></div>
+      <div class="nt"><div class="h"><b>10</b><h4>The place behind the brand</h4></div><p>A large photo of the physical place behind the brand, with a short story.</p><p class="fit"><strong>For Timeless:</strong> your Bangalore facility: a short “How it is made” video (you ticked video, process photos and a how-it-is-made page).</p></div>
+
+      <div class="w last"><span class="pin">11</span><div class="half"><div><span class="big">Want some good news?</span><div class="field">Email address <span class="bt" style="margin:0">Sign up</span></div></div><div class="ftr" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div><div class="ln s"></div><div class="ln s"></div></div><div><div class="ln s"></div><div class="ln s"></div></div></div></div></div>
+      <div class="nt"><div class="h"><b>11</b><h4>Newsletter and footer</h4></div><p>A quiet newsletter line and a simple footer.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPARE ============ -->
+<section class="sec" id="compare">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>A and B side by side</h2></div>
+      <p>Both are proven layouts for natural cosmetics in Germany. They differ in how fast they push to the cart and how much space they give the story.</p>
+    </div>
+    <div class="scroll" style="display:block">
+    <table class="vs">
+      <thead><tr><th></th><th>A · Fragrance-first</th><th>B · Story-led</th></tr></thead>
+      <tbody>
+        <tr><td>Feel</td><td>Warm, busy in a good way, like a well-stocked shop</td><td>Calm and premium, lots of space, like a magazine</td></tr>
+        <tr><td>Best for</td><td>Cold visitors from Meta ads who want to browse</td><td>Visitors who need to trust a new brand first</td></tr>
+        <tr><td>Way in</td><td>By scent family and by moment</td><td>By story, gift finder and sets</td></tr>
+        <tr><td>Path to cart</td><td>Very short: a “+” quick add on every product card</td><td>A step slower: story blocks, sets and gift finder lead to products</td></tr>
+        <tr><td>Fits your answers</td><td>Choice of fragrance, packs of 4/8/12, simple scent finder, reviews</td><td>Premium and calm, how it is made, gift finder, sets</td></tr>
+        <tr><td>Watch out</td><td>Can feel too transactional if overdone</td><td>Can slow down people who already know what they want</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROPOSAL ============ -->
+<section class="sec alt" id="proposal">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="tag n">Our recommendation</span><h2>A shop that sells on scent, with a calm, story-led look</h2></div>
+      <p>Take A’s structure (scent first, short path to cart) and give it B’s calm, premium look and story blocks. One new module lets people mix their own pack.</p>
+    </div>
+    <div class="plan">
+      <div>
+        <h3 style="margin-bottom:12px">Homepage</h3>
+        <ol class="ol">
+          <li><div><b>Offer bar and menu</b><span>Three links, DE / EN and € / CHF next to the cart.</span></div><span class="src">A</span></li>
+          <li><div><b>Split hero</b><span>Calm promise on the left, a row of colourful bars on the right, “Build your pack” button.</span></div><span class="src">B</span></li>
+          <li><div><b>Trust strip</b><span>Free delivery · about 4 working days · FedEx tracking · reviews.</span></div><span class="src">A</span></li>
+          <li><div><b>Explore by scent family</b><span>Family chips change the fragrance tiles; simple finder, no quiz.</span></div><span class="src">A</span></li>
+          <li><div><b>Build your pack</b><span>Pick 4, 8 or 12, add any fragrances, see the price per bar drop.</span></div><span class="src n">New</span></li>
+          <li><div><b>Bestsellers</b><span>Cards with stars, price per 100 g and quick add.</span></div><span class="src">A + B</span></li>
+          <li><div><b>How it is made</b><span>Half video, half story from the Bangalore facility.</span></div><span class="src">B</span></li>
+          <li><div><b>Three proof icons</b><span>From scratch · own coconut-oil base · pure glycerin.</span></div><span class="src">B</span></li>
+          <li><div><b>Gift finder</b><span>Two taps to a gift pack.</span></div><span class="src">B</span></li>
+          <li><div><b>Reviews</b><span>Photo reviews from German customers.</span></div><span class="src">A</span></li>
+          <li><div><b>Footer</b><span>Tracking, help, legal pages, newsletter.</span></div><span class="src k">Both</span></li>
+        </ol>
+      </div>
+      <div>
+        <h3 style="margin-bottom:12px">New module: Build your pack</h3>
+        <p>Your packs of 4, 8 and 12 with mixed fragrances need a block of their own on the homepage. Pick a pack size, tick fragrances, watch the price per bar drop, add the whole pack in one click.</p>
+        <div class="w first last" style="margin-top:20px;padding-top:0;border-radius:12px"><div class="url" style="margin:0 -36px"><span>Build your pack · new module</span></div>
+          <div style="padding-top:16px"><div class="chips"><span class="ch">Pack of 4</span><span class="ch on">Pack of 8</span><span class="ch">Pack of 12</span></div>
+          <div class="g c4" style="margin-top:12px"><div class="box" style="height:60px">Scent ✓</div><div class="box" style="height:60px">Scent ✓</div><div class="box" style="height:60px">Scent ✓</div><div class="box" style="height:60px">+</div></div>
+          <div class="hd" style="margin-top:12px"><span>3 of 8 chosen · € per bar</span><span class="bt acc" style="margin:0">Add pack to cart</span></div></div></div>
+        <p style="font-size:14px;color:var(--muted);margin-top:10px">The custom-fragrance soap (you choose the notes, minimum 12) would be its own page, linked from this module.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEXT ============ -->
+<section class="sec" id="next">
+  <div class="wrap">
+    <div class="head"><div><h2>What we need from you next</h2></div><p>Once these are in, we turn the chosen structure into the first homepage design.</p></div>
+    <div class="next">
+      <div class="nx"><i class="ph ph-check-circle"></i><h4>Pick a direction</h4><p>Our recommendation, A, B, or tell us what to move around.</p></div>
+      <div class="nx"><i class="ph ph-palette"></i><h4>Brand guidelines</h4><p>Logo files, colours and fonts, so the wireframes can take your look.</p></div>
+      <div class="nx"><i class="ph ph-images"></i><h4>Photos and video</h4><p>Product photos, process shots and any facility video you have.</p></div>
+      <div class="nx"><i class="ph ph-list-checks"></i><h4>Product details</h4><p>Fragrance list with scent families, prices per pack and ingredient lists.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Troopod × Timeless Beauty Secrets · Wireframes only; copy and layout details are placeholders until the design stage.</div></footer>
+</body>
+</html>
