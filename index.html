@@ -7,21 +7,21 @@
 <meta name="claude:search" content="A page-structure proposal for a German soap web shop, shown as greyscale wireframes with notes beside every section. It compares two ways to lay out the homepage, a fragrance-first store and an editorial story-led store, then combines them into one recommended structure. Reads like an annotated wireframe or site map from a design agency.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&family=Figtree:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Poppins:wght@300;400;500;600;700&family=Figtree:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
 <style>
 :root{color-scheme:light;
---bg:light-dark(#ffffff,#1c1917);--soft:light-dark(#f7f5f3,#231f1c);--card:light-dark(#eeeae6,#2d2824);
---ink:light-dark(#1a1714,#f4f0ec);--head:light-dark(#70645c,#d8cdc4);--body:light-dark(#3b3631,#d9d2cb);--muted:light-dark(#7a7068,#a99f97);
---line:light-dark(#e6e1dc,#3a342f);--acc:#009292;--acc2:light-dark(#007674,#3cc2bf);
---paper:light-dark(#ffffff,#221e1b);--ph:light-dark(#efebe8,#2f2a26);--ph2:light-dark(#ddd6d0,#3b3530);--wk:light-dark(#70645c,#cfc3b9);
---serif:"Cormorant Garamond",Garamond,"Times New Roman",serif;--sans:Inter,-apple-system,"Segoe UI",Roboto,sans-serif}
+--bg:#ffffff;--soft:#f4f3f8;--card:#e9e2ff;
+--ink:#000000;--head:#000000;--body:#111111;--muted:#6b6880;
+--line:#e4e1ee;--acc:#8b6bf7;--acc2:#6a4be6;
+--paper:#ffffff;--ph:#efebe8;--ph2:#ddd6d0;--wk:#0e0e12;
+--serif:"DM Sans",-apple-system,"Segoe UI",Roboto,sans-serif;--sans:"DM Sans",-apple-system,"Segoe UI",Roboto,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--body);font:16px/1.55 var(--sans);overflow-x:clip}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--head);letter-spacing:-.02em;margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:700;color:var(--head);letter-spacing:-.02em;margin:0}
 h1{font-size:clamp(38px,4.4vw,64px);line-height:1.04}
 h2{font-size:clamp(32px,3vw,48px);line-height:1.08}
 h3{font-size:clamp(24px,2vw,30px);line-height:1.15}
@@ -32,7 +32,7 @@ a{color:var(--acc2)}
 /* top bar */
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:28px;height:64px}
-.brand{flex:none;font-family:var(--serif);font-size:22px;color:var(--ink);white-space:nowrap}
+.brand{flex:none;display:flex;align-items:center;gap:12px;font-size:15px;font-weight:600;color:var(--ink);white-space:nowrap}.brand img{height:24px;width:auto;display:block}.brand .x{color:var(--muted);font-weight:400}
 .brand small{font-family:var(--sans);font-size:13px;color:var(--muted);margin-left:10px}
 .scroll{overflow-x:auto;display:flex;gap:4px;scrollbar-width:none}
 .scroll a{flex:none;padding:8px 14px;border-radius:8px;color:var(--muted);font-size:14px;font-weight:500;text-decoration:none}
@@ -54,6 +54,9 @@ a{color:var(--acc2)}
 .legend{grid-column:1/-1;font-size:13px;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1px solid var(--line);background:var(--paper)}
 .legend i.n{background:var(--acc);border-color:var(--acc)}.legend i.k{background:var(--wk);border-color:var(--wk)}
+/* template showcase: wireframes use Timeless colours */
+.w,.maps{--acc:#009292;--acc2:#007674;--wk:#70645c;--line:#e6e1dc;--soft:#f7f5f3;--card:#eeeae6;--muted:#7a7068;--ph:#efebe8;--ph2:#ddd6d0}
+.key b.n{background:#009292}
 /* direction typefaces */
 .fa .w,.fa .w .bt,.fa .w .ch,.fa .w .field,.fa .w .opt,.fa .w .tabs,.fa .w .lab{font-family:Poppins,sans-serif}
 .fa .w{font-weight:300}
@@ -80,7 +83,7 @@ a{color:var(--acc2)}
 .url{display:flex;align-items:center;gap:8px;height:40px;margin:0 -36px 0;padding:0 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
 .w.flush .url{margin:0}
 .url span{background:var(--soft);border-radius:6px;padding:3px 12px}
-.pin{position:absolute;left:-14px;top:24px;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center;z-index:2}
+.pin{position:absolute;left:-14px;top:24px;width:28px;height:28px;border-radius:50%;background:#8b6bf7;color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center;z-index:2}
 .w.first .pin{top:64px}
 .nt{padding:24px 0 24px;border-bottom:1px dashed var(--line);font-size:15px}
 .nt.first{padding-top:64px}
@@ -178,7 +181,7 @@ table.vs thead{display:none}table.vs tr{display:block;border-bottom:1px solid va
 
 <header class="top">
   <div class="wrap">
-    <div class="brand">Timeless Beauty Secrets <small>German store · page structure</small></div>
+    <div class="brand"><img src="data:image/png;base64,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" alt="Troopod"><span class="x">×</span>Timeless Beauty Secrets <small>German store · page structure</small></div>
     <nav class="scroll" aria-label="Sections">
       <a href="#overview">Overview</a>
       <a href="#a-home">A · Homepage</a>
@@ -193,9 +196,9 @@ table.vs thead{display:none}table.vs tr{display:block;border-bottom:1px solid va
 <section class="hero" id="overview">
   <div class="wrap">
     <div>
-      <span class="tag">Draft for discussion · Troopod · in your current site colours</span>
+      <span class="tag">Troopod proposal · draft for discussion</span>
       <h1>Two ways to structure the German soap store homepage, and the one we recommend</h1>
-      <p class="lead">These are layouts, not designs. Grey boxes stand for photos and text; the notes beside each block say what it does and how it would work for your soaps. Each direction is set in the typefaces that suit its style; colours and photography come later, from your brand guidelines.</p>
+      <p class="lead">These are layouts, not designs. Grey boxes stand for photos and text; the notes beside each block say what it does and how it would work for your soaps. The wireframes are shown in your current site colours, each direction in the typefaces that suit its style; final colours and photography come from your brand guidelines.</p>
       <div class="keys">
         <span class="key"><b>A</b>Fragrance-first store</span>
         <span class="key"><b>B</b>Editorial, story-led store</span>
@@ -384,6 +387,6 @@ table.vs thead{display:none}table.vs tr{display:block;border-bottom:1px solid va
   </div>
 </section>
 
-<footer><div class="wrap">Troopod × Timeless Beauty Secrets · Wireframes only; copy and layout details are placeholders until the design stage.</div></footer>
+<footer><div class="wrap">Prepared by Troopod for Timeless Beauty Secrets · Wireframes only; copy and layout details are placeholders until the design stage.</div></footer>
 </body>
 </html>
